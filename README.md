@@ -23,7 +23,6 @@
 
 ## Live Demo Preview
 
-> **Tip:** Once you record your 15-second demo GIF (using ScreenToGif or Kap), save it as `public/demo.gif` and push it to automatically display your live app preview right here!
 
 <div align="center">
   <img src="./public/demo.gif" alt="VouchCast Live Demo Preview" width="85%" />
