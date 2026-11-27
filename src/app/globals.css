@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #05070b;
+  color: #f8fafc;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Subtle newsroom editorial grid backdrop */
+.bg-newsroom-grid {
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(16, 185, 129, 0.14), transparent),
+    linear-gradient(to right, rgba(148, 163, 184, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+  background-size: 100% 100%, 48px 48px, 48px 48px;
+}
+
+/* Wallet adapter button theme overrides */
+.vouch-wallet-btn .wallet-adapter-button {
+  height: 40px !important;
+  padding: 0 16px !important;
+  border-radius: 0.75rem !important;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+  color: #022c22 !important;
+  font-weight: 700 !important;
+  font-size: 0.875rem !important;
+  line-height: 1 !important;
+  border: 1px solid rgba(52, 211, 153, 0.4) !important;
+  transition: transform 0.15s ease, filter 0.15s ease !important;
+}
+
+.vouch-wallet-btn .wallet-adapter-button:hover:not([disabled]) {
+  filter: brightness(1.08) !important;
+}
+
+.vouch-wallet-btn .wallet-adapter-button-trigger {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+}
+
+.wallet-adapter-modal-wrapper {
+  background: #0f172a !important;
+  border: 1px solid rgba(148, 163, 184, 0.2) !important;
+  border-radius: 1rem !important;
+}
+
+/* Native audio player dark tint */
+audio {
+  color-scheme: dark;
+}
